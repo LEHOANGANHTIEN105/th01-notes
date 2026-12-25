@@ -96,7 +96,7 @@ Các chức năng cần kiểm tra:
 
 **Màn hình danh sách ghi chú**
 
-![Danh sách ghi chú]("C:\Users\laptop\OneDrive\Pictures\images\01-notes-list.jpg")
+![Danh sách ghi chú](https://raw.githubusercontent.com/LEHOANGANHTIEN105/th01-notes/main/01-notes-list.jpg)
 
 **Màn hình chi tiết ghi chú**
 
