@@ -40,7 +40,6 @@ th01-notes/
 ├── index.js
 ├── app.json
 ├── package.json
-├── package-lock.json
 ├── README.md
 │
 └── src/
@@ -97,3 +96,7 @@ Các chức năng cần kiểm tra:
 Ứng dụng sử dụng `useState` để quản lý dữ liệu ghi chú trong bộ nhớ.
 
 Dữ liệu hiện chưa được lưu trữ lâu dài nên sẽ trở về dữ liệu mẫu khi khởi động lại ứng dụng.
+
+## 8. Giao diện ứng dụng
+
+Các hình ảnh nằm trong thư mục screenshots.
