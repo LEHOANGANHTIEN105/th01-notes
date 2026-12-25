@@ -92,24 +92,6 @@ Các chức năng cần kiểm tra:
 | 7 | Kiểm tra dữ liệu nhập rỗng | Đã thử |
 | 8 | Hiển thị danh sách trống | Đã thử |
 
-### Hình ảnh minh chứng
-
-**Màn hình danh sách ghi chú**
-
-![Danh sách ghi chú](https://raw.githubusercontent.com/LEHOANGANHTIEN105/th01-notes/main/01-notes-list.jpg)
-
-**Màn hình chi tiết ghi chú**
-
-![Chi tiết ghi chú](screenshots/"C:\Users\laptop\OneDrive\Pictures\images\02-note-detail.jpg")
-
-**Màn hình thêm ghi chú**
-
-![Thêm ghi chú](screenshots/"C:\Users\laptop\OneDrive\Pictures\images\03-add-note.jpg")
-
-**Màn hình chỉnh sửa ghi chú**
-
-![Chỉnh sửa ghi chú](screenshots/"C:\Users\laptop\OneDrive\Pictures\images\04-edit-note.jpg")
-
 ## 7. Quản lý dữ liệu
 
 Ứng dụng sử dụng `useState` để quản lý dữ liệu ghi chú trong bộ nhớ.
