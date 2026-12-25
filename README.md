@@ -96,19 +96,19 @@ Các chức năng cần kiểm tra:
 
 **Màn hình danh sách ghi chú**
 
-![Danh sách ghi chú](screenshots/01-notes-list.png)
+![Danh sách ghi chú]("C:\Users\laptop\OneDrive\Pictures\images\01-notes-list.jpg")
 
 **Màn hình chi tiết ghi chú**
 
-![Chi tiết ghi chú](screenshots/02-note-detail.png)
+![Chi tiết ghi chú](screenshots/"C:\Users\laptop\OneDrive\Pictures\images\02-note-detail.jpg")
 
 **Màn hình thêm ghi chú**
 
-![Thêm ghi chú](screenshots/03-add-note.png)
+![Thêm ghi chú](screenshots/"C:\Users\laptop\OneDrive\Pictures\images\03-add-note.jpg")
 
 **Màn hình chỉnh sửa ghi chú**
 
-![Chỉnh sửa ghi chú](screenshots/04-edit-note.png)
+![Chỉnh sửa ghi chú](screenshots/"C:\Users\laptop\OneDrive\Pictures\images\04-edit-note.jpg")
 
 ## 7. Quản lý dữ liệu
 
