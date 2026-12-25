@@ -85,7 +85,3 @@ npx expo start --web
 | 14 | Thử trên màn hình điện thoại nhỏ | Nội dung có thể cuộn, thao tác được | CHƯA THỬ |
 
 **Lưu ý về dữ liệu:** Bản TH01 này dùng `useState` để quản lý dữ liệu trong bộ nhớ theo yêu cầu cốt lõi của đề. Dữ liệu sẽ trở về dữ liệu mẫu khi ứng dụng khởi động lại. Lưu trữ bền vững là phần mở rộng, không phải tiêu chí bắt buộc trong rubric TH01 được cung cấp.
-
-## Ghi chú quá trình học với PLAI
-
-Hãy ghi lại câu hỏi thực tế đã gửi trên tài khoản PLAI và phần em đã tự chỉnh sửa sau khi nhận gợi ý. Không ghi rằng đã hỏi PLAI nếu chưa thực hiện.
