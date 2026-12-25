@@ -89,7 +89,3 @@ npx expo start --web
 ## Ghi chú quá trình học với PLAI
 
 Hãy ghi lại câu hỏi thực tế đã gửi trên tài khoản PLAI và phần em đã tự chỉnh sửa sau khi nhận gợi ý. Không ghi rằng đã hỏi PLAI nếu chưa thực hiện.
-
-## Trạng thái kiểm thử
-
-Dự án được tạo và đóng gói để người học cài đặt, chạy thử. Các trường trong cột “Kết quả thực tế” hiện để `CHƯA THỬ`; cần cập nhật trung thực sau khi chạy trên Android/iOS hoặc trình giả lập.
